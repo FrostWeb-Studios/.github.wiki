@@ -11,19 +11,19 @@ Official documentation for FrostWeb Studios' Unreal Engine 5 marketplace plugins
 | [[FW Skill System]] | RS-style skill progression with XP curves, leveling, GAS integration, and milestone rewards | Ready |
 | [[FW Faction System]] | Dynamic faction and reputation system with AI integration, replication, and persistence | Ready |
 
-### In Development
+### Near Ready
 
 | Plugin | Description | Status |
 |--------|-------------|--------|
-| [[FW Guild System]] | Player guild management with ranks, permissions, and replicated state | Near Ready |
-| [[FW Party System]] | Beacon-based party networking with invites, leader migration, and session management | Near Ready |
-| [[FW GAS System]] | Gameplay Ability System wrapper with attribute sets, effects, and UI helpers | Near Ready |
-| [[FW AI System]] | AI behavior framework with threat tables, leash/patrol systems, and spawners | Near Ready |
-| [[FW Chat System]] | Socket.IO-based real-time chat with channels, whispers, and commands | In Progress |
-| [[FW Inventory System]] | Item management with slots, stacking, drag-drop, and equipment | In Progress |
-| [[FW Customization System]] | Character customization with mesh-merge and material overrides | In Progress |
-| [[FW Dialogue System]] | Node-based dialogue graphs with conditions, actions, and quest hooks | In Progress |
-| [[FW Quest System]] | Quest state machine with objectives, tracking, and rewards | In Progress |
+| [[FW Guild System]] | Guild management with ranks, permissions, invitations, and HTTP API integration | Near Ready |
+| [[FW Party System]] | Beacon-based party networking with join codes, invites, and level transfer persistence | Near Ready |
+| [[FW GAS System]] | GAS framework with attribute sets, combo system, ability queueing, and modular actors | Near Ready |
+| [[FW AI System]] | MMO-style NPC AI with threat tables, leash mechanics, spawning, and instance scaling | Near Ready |
+| [[FW Chat System]] | Socket.IO real-time chat with channels, whispers, slash commands, and guild integration | Near Ready |
+| [[FW Inventory System]] | Items, equipment, augmentation, crafting, banking, vendors, and set bonuses | Near Ready |
+| [[FW Customization System]] | Race/gender character customization with DMI textures and unlock tracking | Near Ready |
+| [[FW Dialogue System]] | Data-driven dialogue trees with conditions, actions, and cross-plugin integration | Near Ready |
+| [[FW Quest System]] | Modular quest framework with tasks, conditions, rewards, party support, and daily resets | Near Ready |
 
 ## Getting Started
 
